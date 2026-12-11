@@ -1,0 +1,14 @@
+{
+  "name": "b2b-sales-skills",
+  "owner": { "name": "cegtec" },
+  "description": "B2B sales from positive reply to paid deal: discovery, demo, offer, closing, follow up, call tasks, objections and a weekly pipeline review.",
+  "plugins": [
+    {
+      "name": "b2b-sales",
+      "source": "./",
+      "description": "Thirteen sales skills that read and write a shared company brain, a twelve objection guide and a weekly sales loop. Drafts only, a human sends.",
+      "version": "0.1.0",
+      "author": { "name": "cegtec" }
+    }
+  ]
+}

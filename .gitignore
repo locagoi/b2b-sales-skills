@@ -1,0 +1,14 @@
+# Credentials: never commit
+.mcp.json
+.env
+.env.*
+*.key
+*.pem
+.claude/settings.local.json
+
+# Your own brain and results stay private
+brain/
+loops/reports/*
+!loops/reports/.gitkeep
+*.log
+*.jsonl

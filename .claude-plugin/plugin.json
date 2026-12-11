@@ -1,0 +1,8 @@
+{
+  "name": "b2b-sales",
+  "displayName": "B2B Sales Skills",
+  "version": "0.1.0",
+  "description": "Positive reply, inbound qualification, discovery, demo, closing, payment after acceptance, deal follow up, call tasks, call script tests, proposal decks and a weekly pipeline review. Drafts only, stored in brain/meetings/ and brain/learnings/.",
+  "author": { "name": "cegtec" },
+  "keywords": ["b2b", "sales", "discovery", "closing", "objections", "pipeline", "follow-up"]
+}
