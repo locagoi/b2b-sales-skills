@@ -67,6 +67,15 @@ positive reply -> discovery -> demo -> offer -> closing -> payment
                  pipeline-review every week -> brain/learnings
 ```
 
+## Runs in GTM GOAT
+
+These plays run natively in GTM GOAT; with any agent via the GTM GOAT MCP. They live in the canonical repo [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills):
+
+- [reply-to-meeting-approval](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/reply-to-meeting-approval): positive reply to deal and meeting draft for approval
+- [positive-reply-plan-deck](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/positive-reply-plan-deck): one plan deck as a draft in the same thread
+- [call-script-experiment](https://github.com/locagoi/gtm-outbound-skills/tree/main/gtm/plays/call-script-experiment): measure which call script books meetings
+- [09-reply-handling](https://github.com/locagoi/gtm-outbound-skills/blob/main/gtm/modules/09-reply-handling.md) (module)
+
 ## Related repos
 
 [gtm-agent-team](https://github.com/locagoi/gtm-agent-team) (hub, brain and loops) · [gtm-strategy-skills](https://github.com/locagoi/gtm-strategy-skills) (positioning, offer, ICP) · [gtm-outbound-skills](https://github.com/locagoi/gtm-outbound-skills) (build and run campaigns) · [lead-research-skills](https://github.com/cegtec/lead-research-skills) (lists and contacts) · [ai-search-skills](https://github.com/locagoi/ai-search-skills) · [agent-friendly-website](https://github.com/locagoi/agent-friendly-website)
